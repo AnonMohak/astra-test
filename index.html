@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Keyform — Mohak’s keyboard studio</title>
+</head>
+<body>
+ <main id="stage" aria-label="Interactive keyboard. Type or tap keys, drag to rotate, scroll to zoom."></main>
+ <header>
+  <strong><svg viewBox="0 0 40 32" fill="currentColor" aria-hidden="true"><g transform="translate(10 2) skewX(-19)"><rect width="8" height="27" rx="2"/><rect x="11" width="8" height="20" rx="2"/><rect x="22" width="8" height="13" rx="2"/></g></svg>Keyform</strong>
+  <div class="controls">
+   <button id="audio" aria-label="Switch sound" aria-expanded="false"><i data-lucide="volume-2"></i><span>Thock</span><i data-lucide="chevron-down"></i></button>
+   <div id="menu" hidden></div>
+   <button id="full" aria-label="Toggle fullscreen"><i data-lucide="maximize"></i></button>
+   <button id="save" aria-label="Save PNG"><i data-lucide="download"></i><span>Save PNG</span></button>
+  </div>
+ </header>
+ <section>
+  <h1 aria-live="polite"></h1>
+  <div class="nav"><button id="prev" aria-label="Previous colorway"><i data-lucide="arrow-left"></i></button><output></output><button id="next" aria-label="Next colorway"><i data-lucide="arrow-right"></i></button></div>
+ </section>
+ <footer>
+  <div class="hint"><i data-lucide="mouse"></i>Drag to rotate <b>·</b> Type to play</div>
+  <div id="palette" aria-label="Colorways"></div>
+  <button id="reset"><i data-lucide="rotate-ccw"></i>Reset view</button>
+ </footer>
+ <script type="module" src="/main.js"></script>
+</body>
+</html>

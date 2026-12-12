@@ -1,0 +1,19 @@
+{
+  "name": "astra-test",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "node check.js",
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "playwright": "^1.65.0",
+    "three": "^0.183.2",
+    "vite": "^6.4.6"
+  }
+}
